@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ATLAS dynamics</title>
+    <meta
+      name="description"
+      content="ATLAS dynamics adalah dossier visual tentang AI: fondasi, percepatan, manfaat, risiko, dampak pada manusia, dampak pada bumi, dan tata kelola."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="progress-track" aria-hidden="true">
+      <div class="progress-value"></div>
+    </div>
+
+    <div class="noise-layer" aria-hidden="true"></div>
+    <div class="glow glow-one" aria-hidden="true"></div>
+    <div class="glow glow-two" aria-hidden="true"></div>
+
+    <div class="site-shell">
+      <header class="hero" id="top">
+        <section class="hero-card panel">
+          <div class="brand-row">
+            <p class="eyebrow">ATLAS dynamics</p>
+            <span class="status-pill">dossier / artificial intelligence</span>
+          </div>
+
+          <h1>AI sebagai sistem: apa yang dibangun, kenapa melesat, dan apa biayanya.</h1>
+
+          <p class="hero-copy">
+            Website ini dibangun seperti arsip bacaan panjang. Isinya fokus pada
+            fondasi intelektual AI, jalur perkembangan teknisnya, manfaat
+            operasional, sumber kegagalannya, dampak pada manusia, biaya
+            infrastruktur, dan tiga sistem yang paling sering muncul dalam
+            percakapan umum: ChatGPT, Grok, dan Gemini.
+          </p>
+
+          <div class="hero-meta">
+            <article class="meta-card">
+              <span class="meta-label">Isi</span>
+              <strong>11 bab</strong>
+              <p>Mulai dari abstrak, fondasi, linimasa, sampai penutup yang siap dipublish.</p>
+            </article>
+            <article class="meta-card">
+              <span class="meta-label">Nada</span>
+              <strong>Terukur</strong>
+              <p>Bahasa sengaja dibuat rapi, singkat, dan tidak sensasional.</p>
+            </article>
+            <article class="meta-card">
+              <span class="meta-label">Referensi</span>
+              <strong>Tautan rujukan</strong>
+              <p>Setiap bab punya tautan pendalaman yang bisa dibuka langsung.</p>
+            </article>
+          </div>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#abstrak">Mulai baca</a>
+            <a class="button button-secondary" href="#ai-terkenal">Lihat AI terkenal</a>
+          </div>
+
+          <div class="hero-note">
+            <span class="hero-note-label">Premis</span>
+            <p>
+              Tidak ada satu orang tunggal yang menciptakan AI. Bidang ini lahir
+              dari logika, statistik, komputasi, optimasi, psikologi kognitif,
+              neurosains, dan kemajuan perangkat keras.
+            </p>
+          </div>
+        </section>
+
+        <aside class="index-card panel">
+          <p class="index-kicker">Daftar isi</p>
+          <nav class="index-nav" aria-label="Navigasi bab">
+            <a href="#abstrak"><span>01</span> Abstrak</a>
+            <a href="#fondasi"><span>02</span> Fondasi</a>
+            <a href="#linimasa"><span>03</span> Linimasa</a>
+            <a href="#tokoh"><span>04</span> Tokoh</a>
+            <a href="#peta"><span>05</span> Peta teknologi</a>
+            <a href="#manfaat"><span>06</span> Manfaat</a>
+            <a href="#risiko"><span>07</span> Risiko</a>
+            <a href="#manusia"><span>08</span> Dampak manusia</a>
+            <a href="#bumi"><span>09</span> Dampak bumi</a>
+            <a href="#tata-kelola"><span>10</span> Tata kelola</a>
+            <a href="#ai-terkenal"><span>11</span> AI terkenal</a>
+          </nav>
+          <div class="toc-note">
+            <p>
+              Halaman ini sengaja panjang. Tujuannya agar bisa dibaca seperti
+              satu dokumen utuh, bukan kumpulan slogan.
+            </p>
+          </div>
+        </aside>
+      </header>
+
+      <main class="chapters">
+        <section class="chapter panel reveal" id="abstrak">
+          <div class="chapter-header">
+            <p class="chapter-number">Bab 01</p>
+            <h2>Abstrak</h2>
+          </div>
+
+          <div class="two-column">
+            <div class="prose-block">
+              <p>
+                AI adalah kumpulan metode untuk membangun sistem yang dapat
+                mengenali pola, memprediksi hasil, memilih aksi, atau
+                menghasilkan keluaran baru dari data. Istilah ini menampung
+                banyak pendekatan yang tidak identik: rule-based system, machine
+                learning, deep learning, model bahasa besar, sistem multimodal,
+                dan workflow yang menggabungkan model dengan tools eksternal.
+              </p>
+              <p>
+                Percepatan AI dalam satu dekade terakhir terjadi karena banyak
+                lapisan bergerak bersama: data digital melimpah, GPU dan cloud
+                lebih mudah diakses, arsitektur model membaik, open-source
+                mempercepat difusi teknik, dan antarmuka chat menurunkan hambatan
+                adopsi untuk publik umum.
+              </p>
+            </div>
+            <div class="prose-block">
+              <p>
+                Di sisi terang, AI membantu riset, aksesibilitas, efisiensi
+                kerja, pemantauan sistem, dan simulasi awal. Di sisi gelap, AI
+                memperbesar bias, mempermudah disinformasi, memperumit hak
+                cipta, dan menambah tekanan pada data center, energi, air, dan
+                rantai pasok perangkat keras.
+              </p>
+              <p>
+                Karena itu pertanyaan pentingnya bukan apakah AI baik atau buruk
+                secara mutlak, melainkan siapa yang menerima manfaat, siapa yang
+                menanggung biaya, dan mekanisme apa yang tersedia ketika sistem
+                salah.
+              </p>
+            </div>
+          </div>
+
+          <div class="summary-grid">
+            <article class="note-card">
+              <h3>AI paling kuat saat targetnya jelas</h3>
+              <p>Semakin jelas data, objective, dan evaluasi, semakin stabil hasilnya.</p>
+            </article>
+            <article class="note-card">
+              <h3>Kecepatan bukan jaminan kedewasaan</h3>
+              <p>Banyak sistem tampak kuat di demo, tetapi masih rapuh di lingkungan nyata.</p>
+            </article>
+            <article class="note-card">
+              <h3>Dampaknya tidak terbagi rata</h3>
+              <p>Manfaat dan kerugian AI tersebar tidak simetris antar profesi dan kelompok.</p>
+            </article>
+            <article class="note-card">
+              <h3>Model hanyalah satu lapisan</h3>
+              <p>Nilai sistem AI juga ditentukan oleh data, UI, workflow, dan kebijakan.</p>
+            </article>
+          </div>
+
+          <div class="resource-block">
+            <span class="resource-label">Wikipedia</span>
+            <div class="resource-links">
+              <a href="https://en.wikipedia.org/wiki/Artificial_intelligence" target="_blank" rel="noreferrer">Artificial intelligence</a>
+              <a href="https://en.wikipedia.org/wiki/Machine_learning" target="_blank" rel="noreferrer">Machine learning</a>
+              <a href="https://en.wikipedia.org/wiki/Large_language_model" target="_blank" rel="noreferrer">Large language model</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="chapter panel reveal" id="fondasi">
+          <div class="chapter-header">
+            <p class="chapter-number">Bab 02</p>
+            <h2>Fondasi intelektual AI</h2>
+          </div>
+
+          <div class="three-column">
+            <article class="essay-card">
+              <h3>Logika dan simbol</h3>
+              <p>
+                Riset awal AI kuat pada gagasan bahwa pengetahuan dapat
+                direpresentasikan sebagai simbol, aturan, dan prosedur inferensi.
+                Pendekatan ini berguna untuk domain formal, tetapi kesulitan
+                menghadapi dunia nyata yang berisik dan ambigu.
+              </p>
+            </article>
+            <article class="essay-card">
+              <h3>Statistik dan probabilitas</h3>
+              <p>
+                Pergeseran ke metode statistik mengubah AI dari mesin aturan
+                menjadi mesin pembelajar pola. Dari titik ini, data menjadi
+                bahan bakar utama untuk prediksi, ranking, dan klasifikasi.
+              </p>
+            </article>
+            <article class="essay-card">
+              <h3>Neural networks dan skala</h3>
+              <p>
+                Gagasan tentang neuron buatan sebenarnya lama, tetapi baru
+                dominan ketika komputasi paralel, dataset besar, dan teknik
+                training cukup matang.
+              </p>
+            </article>
+          </div>
+
+          <div class="lineage-grid">
+            <article class="lineage-card">
+              <span>Logika formal</span>
+              <p>Untuk penalaran yang konsisten.</p>
+            </article>
+            <article class="lineage-card">
+              <span>Statistik</span>
+              <p>Untuk belajar dari data yang tidak sempurna.</p>
+            </article>
+            <article class="lineage-card">
+              <span>Teori keputusan</span>
+              <p>Untuk memilih aksi di bawah ketidakpastian.</p>
+            </article>
+            <article class="lineage-card">
+              <span>Neurosains</span>
+              <p>Untuk inspirasi tentang persepsi dan pembelajaran.</p>
+            </article>
+            <article class="lineage-card">
+              <span>Hardware</span>
+              <p>Untuk mengubah ide menjadi sistem yang bisa diskalakan.</p>
+            </article>
+          </div>
+
+          <div class="resource-block">
+            <span class="resource-label">Wikipedia</span>
+            <div class="resource-links">
+              <a href="https://en.wikipedia.org/wiki/Turing_test" target="_blank" rel="noreferrer">Turing test</a>
+              <a href="https://en.wikipedia.org/wiki/Dartmouth_workshop" target="_blank" rel="noreferrer">Dartmouth workshop</a>
+              <a href="https://en.wikipedia.org/wiki/Artificial_intelligence" target="_blank" rel="noreferrer">Artificial intelligence</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="chapter panel reveal" id="linimasa">
+          <div class="chapter-header">
+            <p class="chapter-number">Bab 03</p>
+            <h2>Linimasa percepatan</h2>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline-card">
+              <span class="year">1943</span>
+              <div>
+                <h3>Model neuron buatan</h3>
+                <p>Salah satu batu awal untuk memahami pembelajaran sebagai proses komputasional.</p>
+              </div>
+            </article>
+            <article class="timeline-card">
+              <span class="year">1950</span>
+              <div>
+                <h3>Uji Turing</h3>
+                <p>Pertanyaan tentang mesin cerdas mulai dibingkai lebih operasional.</p>
+              </div>
+            </article>
+            <article class="timeline-card">
+              <span class="year">1956</span>
+              <div>
+                <h3>Dartmouth workshop</h3>
+                <p>Istilah AI masuk ke bahasa formal riset.</p>
+              </div>
+            </article>
+            <article class="timeline-card">
+              <span class="year">1970-1980</span>
+              <div>
+                <h3>AI winter</h3>
+                <p>Ekspektasi besar tidak selalu didukung data dan komputasi yang cukup.</p>
+              </div>
+            </article>
+            <article class="timeline-card">
+              <span class="year">1980-an</span>
+              <div>
+                <h3>Expert system</h3>
+                <p>AI mulai berguna untuk domain sempit yang sangat terstruktur.</p>
+              </div>
+            </article>
+            <article class="timeline-card">
+              <span class="year">1997</span>
+              <div>
+                <h3>Deep Blue</h3>
+                <p>Simbol bahwa mesin bisa unggul pada tugas formal tertentu.</p>
+              </div>
+            </article>
+            <article class="timeline-card">
+              <span class="year">2012</span>
+              <div>
+                <h3>Ledakan deep learning</h3>
+                <p>Kombinasi data besar dan GPU mengubah visi komputer dan banyak bidang lain.</p>
+              </div>
+            </article>
+            <article class="timeline-card">
+              <span class="year">2017</span>
+              <div>
+                <h3>Transformer</h3>
+                <p>Arsitektur ini mengubah NLP lalu menjalar ke sistem multimodal.</p>
+              </div>
+            </article>
+            <article class="timeline-card">
+              <span class="year">2020-2024</span>
+              <div>
+                <h3>Model fondasi</h3>
+                <p>AI berpindah dari laboratorium ke produk publik melalui API dan chat interface.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="summary-grid">
+            <article class="note-card">
+              <h3>Open-source mempercepat difusi</h3>
+              <p>Teknik baru lebih cepat turun ke startup, kampus, dan developer individu.</p>
+            </article>
+            <article class="note-card">
+              <h3>UI sederhana mengubah adopsi</h3>
+              <p>Begitu AI hadir dalam chat dan editor, hambatan masuk turun tajam.</p>
+            </article>
+            <article class="note-card">
+              <h3>Inference jadi bisnis</h3>
+              <p>Nilai tidak lagi berhenti di training, tetapi di workflow sehari-hari.</p>
+            </article>
+            <article class="note-card">
+              <h3>Modal mendorong iterasi</h3>
+              <p>Persaingan pasar mempercepat siklus eksperimen ke distribusi produk.</p>
+            </article>
+          </div>
+
+          <div class="resource-block">
+            <span class="resource-label">Wikipedia</span>
+            <div class="resource-links">
+              <a href="https://en.wikipedia.org/wiki/Deep_learning" target="_blank" rel="noreferrer">Deep learning</a>
+              <a href="https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)" target="_blank" rel="noreferrer">Transformer</a>
+              <a href="https://en.wikipedia.org/wiki/Generative_artificial_intelligence" target="_blank" rel="noreferrer">Generative AI</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="chapter panel reveal" id="tokoh">
+          <div class="chapter-header">
+            <p class="chapter-number">Bab 04</p>
+            <h2>Tokoh-tokoh penting</h2>
+          </div>
+
+          <p class="section-intro">
+            AI dibentuk oleh kubu pemikiran yang berbeda: simbolik, probabilistik,
+            koneksionis, visi komputer, dan kritik etika.
+          </p>
+
+          <div class="people-grid">
+            <article class="person-card">
+              <h3>Alan Turing</h3>
+              <p>Fondasi komputasi modern dan diskusi awal tentang mesin cerdas.</p>
+            </article>
+            <article class="person-card">
+              <h3>John McCarthy</h3>
+              <p>Pionir yang membantu membingkai AI sebagai disiplin formal.</p>
+            </article>
+            <article class="person-card">
+              <h3>Judea Pearl</h3>
+              <p>Membawa AI ke ranah penalaran probabilistik dan kausal.</p>
+            </article>
+            <article class="person-card">
+              <h3>Geoffrey Hinton</h3>
+              <p>Tokoh sentral dalam kebangkitan jaringan saraf dan deep learning.</p>
+            </article>
+            <article class="person-card">
+              <h3>Yoshua Bengio</h3>
+              <p>Kontributor utama pada pembelajaran representasi modern.</p>
+            </article>
+            <article class="person-card">
+              <h3>Yann LeCun</h3>
+              <p>Berpengaruh besar pada visi komputer dan sistem pembelajar modern.</p>
+            </article>
+            <article class="person-card">
+              <h3>Fei-Fei Li</h3>
+              <p>Mendorong skala data dan visi komputer sekaligus human-centered AI.</p>
+            </article>
+            <article class="person-card">
+              <h3>Timnit Gebru</h3>
+              <p>Mengingatkan bahwa bias, skala, dan biaya sosial bukan detail kecil.</p>
+            </article>
+          </div>
+
+          <div class="resource-block">
+            <span class="resource-label">Wikipedia</span>
+            <div class="resource-links">
+              <a href="https://en.wikipedia.org/wiki/Geoffrey_Hinton" target="_blank" rel="noreferrer">Geoffrey Hinton</a>
+              <a href="https://en.wikipedia.org/wiki/Fei-Fei_Li" target="_blank" rel="noreferrer">Fei-Fei Li</a>
+              <a href="https://en.wikipedia.org/wiki/Judea_Pearl" target="_blank" rel="noreferrer">Judea Pearl</a>
+              <a href="https://en.wikipedia.org/wiki/Timnit_Gebru" target="_blank" rel="noreferrer">Timnit Gebru</a>
+            </div>
+          </div>
+        </section>
+        <section class="chapter panel reveal" id="peta">
+          <div class="chapter-header">
+            <p class="chapter-number">Bab 05</p>
+            <h2>Peta teknologi AI</h2>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Lapisan</th>
+                  <th>Cara kerja</th>
+                  <th>Kekuatan</th>
+                  <th>Keterbatasan</th>
+                  <th>Contoh pakai</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Rule-based</td>
+                  <td>Aturan ditulis langsung oleh manusia.</td>
+                  <td>Audit mudah dan perilaku relatif stabil.</td>
+                  <td>Rapuh saat dunia nyata tidak sesuai aturan.</td>
+                  <td>Compliance sederhana, validasi form.</td>
+                </tr>
+                <tr>
+                  <td>Machine learning klasik</td>
+                  <td>Belajar pola dari fitur yang disiapkan.</td>
+                  <td>Efisien untuk data tabular dan ranking.</td>
+                  <td>Butuh feature engineering dan data rapi.</td>
+                  <td>Fraud detection, forecasting, scoring.</td>
+                </tr>
+                <tr>
+                  <td>Deep learning</td>
+                  <td>Jaringan saraf belajar representasi berlapis.</td>
+                  <td>Kuat untuk visi, audio, dan bahasa.</td>
+                  <td>Komputasi tinggi dan sulit dijelaskan.</td>
+                  <td>Vision, speech, search ranking.</td>
+                </tr>
+                <tr>
+                  <td>Generative AI</td>
+                  <td>Menghasilkan teks, gambar, audio, atau video baru.</td>
+                  <td>Cepat untuk drafting dan ideasi.</td>
+                  <td>Halusinasi, bias, dan isu hak cipta.</td>
+                  <td>Mockup, writing support, prototyping.</td>
+                </tr>
+                <tr>
+                  <td>Large language model</td>
+                  <td>Model bahasa skala besar berbasis transformer.</td>
+                  <td>Fleksibel untuk tanya jawab dan ringkasan.</td>
+                  <td>Tidak otomatis benar dan mudah overconfident.</td>
+                  <td>Assistant, coding help, support.</td>
+                </tr>
+                <tr>
+                  <td>Multimodal AI</td>
+                  <td>Menggabungkan teks, gambar, audio, dan kadang video.</td>
+                  <td>Lebih dekat dengan input dunia nyata.</td>
+                  <td>Lebih sulit diuji dan dijaga.</td>
+                  <td>Analisis dokumen, visual QA, monitoring.</td>
+                </tr>
+                <tr>
+                  <td>Agentic workflow</td>
+                  <td>Model digabung dengan tools dan langkah kerja.</td>
+                  <td>Bisa menyelesaikan tugas berurutan.</td>
+                  <td>Risk surface membesar karena model dapat bertindak.</td>
+                  <td>Research assistant, task orchestration.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="glossary-grid">
+            <article class="glossary-card">
+              <h3>Training</h3>
+              <p>Fase ketika model belajar pola dari dataset.</p>
+            </article>
+            <article class="glossary-card">
+              <h3>Inference</h3>
+              <p>Fase ketika model dipakai untuk memberi jawaban atau keputusan.</p>
+            </article>
+            <article class="glossary-card">
+              <h3>Retrieval</h3>
+              <p>Pengambilan dokumen eksternal untuk menambah konteks aktual.</p>
+            </article>
+            <article class="glossary-card">
+              <h3>Alignment</h3>
+              <p>Upaya menyelaraskan perilaku model dengan tujuan dan batas manusia.</p>
+            </article>
+          </div>
+
+          <div class="resource-block">
+            <span class="resource-label">Wikipedia</span>
+            <div class="resource-links">
+              <a href="https://en.wikipedia.org/wiki/Deep_learning" target="_blank" rel="noreferrer">Deep learning</a>
+              <a href="https://en.wikipedia.org/wiki/Large_language_model" target="_blank" rel="noreferrer">Large language model</a>
+              <a href="https://en.wikipedia.org/wiki/Multimodal_learning" target="_blank" rel="noreferrer">Multimodal learning</a>
+              <a href="https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)" target="_blank" rel="noreferrer">Transformer</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="chapter panel reveal" id="manfaat">
+          <div class="chapter-header">
+            <p class="chapter-number">Bab 06</p>
+            <h2>Manfaat yang paling nyata</h2>
+          </div>
+
+          <div class="benefit-grid">
+            <article class="analysis-card">
+              <h3>Riset dan sains</h3>
+              <p>AI membantu analisis dataset besar, pencarian pola, dan simulasi awal yang sulit dibaca manual.</p>
+            </article>
+            <article class="analysis-card">
+              <h3>Produktivitas kerja</h3>
+              <p>Nilai besar AI sering muncul pada tugas kecil yang dilakukan berulang: ringkas, ubah format, susun draft, cari anomali.</p>
+            </article>
+            <article class="analysis-card">
+              <h3>Aksesibilitas</h3>
+              <p>Caption otomatis, speech-to-text, text-to-speech, dan bantuan bahasa memberi dampak langsung.</p>
+            </article>
+            <article class="analysis-card">
+              <h3>Pemantauan sistem</h3>
+              <p>AI kuat untuk mendeteksi anomali, fraud, dan potensi kegagalan lebih awal.</p>
+            </article>
+            <article class="analysis-card">
+              <h3>Pendidikan</h3>
+              <p>AI dapat menjadi tutor pendamping jika dipakai untuk memperjelas, bukan menggantikan nalar.</p>
+            </article>
+            <article class="analysis-card">
+              <h3>Prototyping</h3>
+              <p>Generative tools mempercepat iterasi awal untuk desain, teks, dan eksplorasi visual.</p>
+            </article>
+          </div>
+
+          <div class="resource-block">
+            <span class="resource-label">Wikipedia</span>
+            <div class="resource-links">
+              <a href="https://en.wikipedia.org/wiki/Artificial_intelligence" target="_blank" rel="noreferrer">Artificial intelligence</a>
+              <a href="https://en.wikipedia.org/wiki/Generative_artificial_intelligence" target="_blank" rel="noreferrer">Generative AI</a>
+              <a href="https://en.wikipedia.org/wiki/Multimodal_learning" target="_blank" rel="noreferrer">Multimodal learning</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="chapter panel reveal" id="risiko">
+          <div class="chapter-header">
+            <p class="chapter-number">Bab 07</p>
+            <h2>Risiko teknis dan sosial</h2>
+          </div>
+
+          <div class="risk-grid">
+            <article class="analysis-card danger">
+              <h3>Bias</h3>
+              <p>Data historis yang berat sebelah mudah berubah menjadi keputusan yang tampak objektif.</p>
+            </article>
+            <article class="analysis-card danger">
+              <h3>Halusinasi</h3>
+              <p>Model generatif bisa terdengar rapi sambil menyampaikan informasi yang keliru.</p>
+            </article>
+            <article class="analysis-card danger">
+              <h3>Disinformasi</h3>
+              <p>Biaya produksi teks, gambar, audio, dan video manipulatif turun drastis.</p>
+            </article>
+            <article class="analysis-card danger">
+              <h3>Privasi</h3>
+              <p>Data latih dan data penggunaan dapat memperluas permukaan risiko kebocoran.</p>
+            </article>
+            <article class="analysis-card danger">
+              <h3>Hak cipta</h3>
+              <p>Konten latih dan hasil turunan memunculkan sengketa yang belum tuntas.</p>
+            </article>
+            <article class="analysis-card danger">
+              <h3>Ketergantungan</h3>
+              <p>Organisasi bisa terlalu bergantung pada model yang tidak sepenuhnya dipahami.</p>
+            </article>
+          </div>
+
+          <div class="table-wrap compact-table">
+            <table>
+              <thead>
+                <tr>
+                  <th>Titik gagal</th>
+                  <th>Kenapa terjadi</th>
+                  <th>Pengaman yang diperlukan</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Output salah tapi meyakinkan</td>
+                  <td>Model mengoptimalkan kelancaran pola, bukan kebenaran mutlak.</td>
+                  <td>Verifikasi sumber, retrieval, dan review manusia.</td>
+                </tr>
+                <tr>
+                  <td>Jawaban bias</td>
+                  <td>Dataset dan feedback pengguna tidak netral.</td>
+                  <td>Audit evaluasi lintas kelompok dan domain.</td>
+                </tr>
+                <tr>
+                  <td>Workflow gagal di edge case</td>
+                  <td>Model kuat di rata-rata, lemah di kasus ekstrem.</td>
+                  <td>Fallback manual dan logging yang jelas.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="resource-block">
+            <span class="resource-label">Wikipedia</span>
+            <div class="resource-links">
+              <a href="https://en.wikipedia.org/wiki/Algorithmic_bias" target="_blank" rel="noreferrer">Algorithmic bias</a>
+              <a href="https://en.wikipedia.org/wiki/Generative_artificial_intelligence" target="_blank" rel="noreferrer">Generative AI</a>
+              <a href="https://en.wikipedia.org/wiki/AI_alignment" target="_blank" rel="noreferrer">AI alignment</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="chapter panel reveal" id="manusia">
+          <div class="chapter-header">
+            <p class="chapter-number">Bab 08</p>
+            <h2>Dampak pada manusia</h2>
+          </div>
+
+          <div class="two-column">
+            <div class="prose-block">
+              <p>
+                Dampak AI paling terasa pada kerja pengetahuan. Tugas yang
+                repetitif, berbasis template, atau bergantung pada pengolahan
+                teks dan visual cenderung berubah paling cepat. Yang bergeser
+                bukan selalu profesinya secara utuh, melainkan urutan kerja,
+                kecepatan produksi, dan komposisi skill yang dibutuhkan.
+              </p>
+              <p>
+                Dalam pendidikan, AI dapat mempercepat pemahaman dan eksplorasi,
+                tetapi juga bisa melemahkan disiplin berpikir jika dipakai untuk
+                melewati proses analisis.
+              </p>
+            </div>
+            <div class="prose-block">
+              <p>
+                AI juga mengubah hubungan manusia dengan otoritas informasi.
+                Dulu orang mencari dokumen lalu menafsirkan sendiri. Sekarang
+                orang cenderung menerima jawaban yang sudah diringkas oleh model.
+                Kenyamanan ini berguna, tetapi berbahaya jika membuat pengguna
+                berhenti memeriksa sumber dan konteks.
+              </p>
+              <p>
+                Karena itu dampak AI tidak hanya soal efisiensi, tetapi juga
+                soal literasi, rasa percaya, dan keseimbangan daya tawar di pasar kerja.
+              </p>
+            </div>
+          </div>
+
+          <div class="summary-grid">
+            <article class="note-card">
+              <h3>Pekerjaan berubah per tugas</h3>
+              <p>AI cenderung mengganti bagian kerja, bukan selalu seluruh profesi sekaligus.</p>
+            </article>
+            <article class="note-card">
+              <h3>Skill yang naik</h3>
+              <p>Verifikasi, framing masalah, judgement, taste, dan integrasi lintas konteks.</p>
+            </article>
+            <article class="note-card">
+              <h3>Skill yang rawan terkomoditisasi</h3>
+              <p>Draft awal, template writing, dan kerja rutin berbasis pola.</p>
+            </article>
+            <article class="note-card">
+              <h3>Masalah utama</h3>
+              <p>Bukan hanya kehilangan kerja, tetapi transisi yang terlalu cepat.</p>
+            </article>
+          </div>
+
+          <div class="resource-block">
+            <span class="resource-label">Wikipedia</span>
+            <div class="resource-links">
+              <a href="https://en.wikipedia.org/wiki/Artificial_intelligence" target="_blank" rel="noreferrer">Artificial intelligence</a>
+              <a href="https://en.wikipedia.org/wiki/Generative_artificial_intelligence" target="_blank" rel="noreferrer">Generative AI</a>
+              <a href="https://en.wikipedia.org/wiki/Algorithmic_bias" target="_blank" rel="noreferrer">Algorithmic bias</a>
+            </div>
+          </div>
+        </section>
+        <section class="chapter panel reveal" id="bumi">
+          <div class="chapter-header">
+            <p class="chapter-number">Bab 09</p>
+            <h2>Dampak pada bumi dan infrastruktur</h2>
+          </div>
+
+          <div class="two-column">
+            <div class="prose-block">
+              <p>
+                Diskusi AI sering berhenti pada layar dan melupakan infrastrukturnya.
+                Padahal model besar bergantung pada data center, pendinginan, air,
+                logistik server, manufaktur chip, dan jaringan energi.
+              </p>
+              <p>
+                Dampak ekologis AI tidak sama pada semua sistem. Model kecil
+                lokal berbeda jauh dari layanan besar yang melayani jutaan query.
+              </p>
+            </div>
+            <div class="prose-block">
+              <p>
+                Di sisi lain, AI juga dapat membantu optimasi grid, prediksi
+                cuaca ekstrem, pemeliharaan prediktif, dan efisiensi logistik.
+                Jadi nilainya tergantung pada jenis model, skala, sumber energi,
+                dan manfaat sistemik yang benar-benar tercapai.
+              </p>
+              <p>
+                Pertanyaan yang jujur adalah: AI jenis apa, pada skala berapa,
+                untuk manfaat apa, dan dengan biaya material sebesar apa.
+              </p>
+            </div>
+          </div>
+
+          <div class="impact-grid">
+            <article class="essay-card">
+              <h3>Beban utama</h3>
+              <ul>
+                <li>Listrik untuk training dan inference.</li>
+                <li>Air dan pendinginan data center.</li>
+                <li>Material untuk server dan chip.</li>
+                <li>E-waste dan ekspansi infrastruktur fisik.</li>
+              </ul>
+            </article>
+            <article class="essay-card">
+              <h3>Potensi nilai</h3>
+              <ul>
+                <li>Optimasi energi dan routing.</li>
+                <li>Prediksi anomali industri.</li>
+                <li>Model cuaca dan kebencanaan.</li>
+                <li>Efisiensi rantai pasok.</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="resource-block">
+            <span class="resource-label">Wikipedia</span>
+            <div class="resource-links">
+              <a href="https://en.wikipedia.org/wiki/Data_center" target="_blank" rel="noreferrer">Data center</a>
+              <a href="https://en.wikipedia.org/wiki/Generative_artificial_intelligence" target="_blank" rel="noreferrer">Generative AI</a>
+              <a href="https://en.wikipedia.org/wiki/Artificial_intelligence" target="_blank" rel="noreferrer">Artificial intelligence</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="chapter panel reveal" id="tata-kelola">
+          <div class="chapter-header">
+            <p class="chapter-number">Bab 10</p>
+            <h2>Tata kelola yang masuk akal</h2>
+          </div>
+
+          <div class="checklist-grid">
+            <article class="check-card">
+              <h3>Jelaskan fungsi sistem</h3>
+              <p>Pengguna harus tahu kapan AI dipakai, untuk keputusan apa, dan batasnya.</p>
+            </article>
+            <article class="check-card">
+              <h3>Pisahkan area risiko</h3>
+              <p>Draft konten tidak bisa diperlakukan sama dengan keputusan medis atau hukum.</p>
+            </article>
+            <article class="check-card">
+              <h3>Audit sebelum skala</h3>
+              <p>Uji bias, edge case, logging, dan fallback manusia sebelum distribusi luas.</p>
+            </article>
+            <article class="check-card">
+              <h3>Ukur biaya nyata</h3>
+              <p>Termasuk koreksi manual, latensi, konsumsi sumber daya, dan risiko reputasi.</p>
+            </article>
+            <article class="check-card">
+              <h3>Jaga hak pengguna</h3>
+              <p>Harus ada jalur koreksi, banding, dan kontrol terhadap data yang dipakai.</p>
+            </article>
+            <article class="check-card">
+              <h3>Rawat literasi internal</h3>
+              <p>Organisasi yang memakai AI tanpa pendidikan internal biasanya salah menaruh ekspektasi.</p>
+            </article>
+          </div>
+
+          <div class="resource-block">
+            <span class="resource-label">Wikipedia</span>
+            <div class="resource-links">
+              <a href="https://en.wikipedia.org/wiki/AI_alignment" target="_blank" rel="noreferrer">AI alignment</a>
+              <a href="https://en.wikipedia.org/wiki/Algorithmic_bias" target="_blank" rel="noreferrer">Algorithmic bias</a>
+              <a href="https://en.wikipedia.org/wiki/Artificial_intelligence" target="_blank" rel="noreferrer">Artificial intelligence</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="chapter panel reveal" id="ai-terkenal">
+          <div class="chapter-header">
+            <p class="chapter-number">Bab 11</p>
+            <h2>Tiga AI yang paling dikenal luas</h2>
+          </div>
+
+          <div class="featured-grid">
+            <article class="feature-card">
+              <div class="feature-head">
+                <span class="feature-label">01</span>
+                <h3>ChatGPT</h3>
+              </div>
+              <p>
+                Asisten berbasis chat yang memperluas adopsi model bahasa ke
+                publik umum dan mengubah ekspektasi orang terhadap antarmuka
+                komputasi modern.
+              </p>
+              <a href="https://en.wikipedia.org/wiki/ChatGPT" target="_blank" rel="noreferrer">Wikipedia: ChatGPT</a>
+            </article>
+            <article class="feature-card">
+              <div class="feature-head">
+                <span class="feature-label">02</span>
+                <h3>Grok</h3>
+              </div>
+              <p>
+                Chatbot yang relevan untuk dibaca sebagai contoh hubungan antara
+                AI, distribusi media sosial, dan opini publik real-time.
+              </p>
+              <a href="https://en.wikipedia.org/wiki/Grok_(chatbot)" target="_blank" rel="noreferrer">Wikipedia: Grok</a>
+            </article>
+            <article class="feature-card">
+              <div class="feature-head">
+                <span class="feature-label">03</span>
+                <h3>Gemini</h3>
+              </div>
+              <p>
+                Contoh penting dari arah multimodal dan integrasi AI ke
+                ekosistem produk besar berbasis platform.
+              </p>
+              <a href="https://en.wikipedia.org/wiki/Gemini_(chatbot)" target="_blank" rel="noreferrer">Wikipedia: Gemini</a>
+            </article>
+          </div>
+        </section>
+
+      </main>
+
+      <footer class="footer panel">
+        <p>ATLAS dynamics - dossier statis tentang AI untuk dibaca, dipelajari, dan dikembangkan lagi.</p>
+        <a class="back-link" href="#top">Kembali ke atas</a>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
